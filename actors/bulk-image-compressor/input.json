@@ -1,0 +1,8 @@
+{
+  "imageUrls": [
+    "https://raw.githubusercontent.com/lanternfield/apify-actor-examples/main/samples/sample.png"
+  ],
+  "outputFormat": "webp",
+  "quality": 80,
+  "maxWidth": 800
+}

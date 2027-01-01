@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "First sample"
+    },
+    {
+      "id": 2,
+      "name": "Second sample"
+    },
+    {
+      "id": 1,
+      "name": "Duplicate sample"
+    }
+  ],
+  "dedupeBy": [
+    "id"
+  ]
+}
